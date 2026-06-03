@@ -3,7 +3,7 @@
 
 ## Run On Windows
 
-1. Open PowerShell in this folder.
+1. Open PowerShell 
 2. Run app.py from powershell
 3. Open the local URL shown by Flask, usually http://127.0.0.1:5000.
 or just go to
